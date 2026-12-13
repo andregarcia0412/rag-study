@@ -12,6 +12,7 @@ dependencies = [
     "google-genai>=3.9.0",
     "langchain>=1.6.0",
     "langchain-chroma>=1.2.0",
+    "langchain-core>=1.9.4",
     "langchain-google-genai>=4.6.0",
     "langchain-pymupdf4llm>=2.2.0",
     "langchain-text-splitters>=1.2.0",
